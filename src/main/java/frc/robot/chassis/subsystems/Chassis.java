@@ -101,7 +101,7 @@ public class Chassis extends SubsystemBase {
         barge = new Tag(()->getGyroAngle(), ()->getChassisSpeedsRobotRel(), 
             new Camera("barge", new Translation3d(0.13, 0.284, 0.89), 53, 180, CameraType.BARGE));
             
-        visionFuse = new VisionFuse(reefRight, feeder, barge, reefLeft);
+        visionFuse = new VisionFuse(feeder, barge, reefLeft);
 
 
         SmartDashboard.putData("reset gyro", new InstantCommand(() -> setYaw(Rotation2d.kZero)).ignoringDisable(true));
